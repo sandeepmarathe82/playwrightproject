@@ -15,6 +15,9 @@
     <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-surefire-plugin</artifactId><version>3.5.3</version>
       <configuration><suiteXmlFiles><suiteXmlFile>testng.xml</suiteXmlFile></suiteXmlFiles>
         <systemPropertyVariables><browser>${browser}</browser><headless>${headless}</headless></systemPropertyVariables>
+        <environmentVariables>
+          <PLAYWRIGHT_BROWSERS_PATH>${project.basedir}/.playwright-browsers</PLAYWRIGHT_BROWSERS_PATH>
+        </environmentVariables>
       </configuration>
     </plugin>
   </plugins></build>
