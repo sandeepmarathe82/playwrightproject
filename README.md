@@ -69,7 +69,7 @@ src/test/java/
     └── InventoryTest.java
 ```
 
-## Explain it in an interview
+## Explaination
 
 **BaseTest:** creates Playwright, launches the selected browser, creates a fresh browser context and page for each test, then closes resources. If a test fails, it saves a screenshot under `test-output/screenshots`.
 
